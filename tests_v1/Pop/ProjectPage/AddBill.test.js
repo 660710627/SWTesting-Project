@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 import { LoginPage } from '../../pages/LoginPage';
-import { ProjectPage } from '../pages/ProjectPage';
-import { ExpenseFormPage } from '../pages/ExpenseFormPage';
+import { ProjectPage } from '../../pages/Project/ProjectPage';
+import { ExpenseFormPage } from '../../pages/Income_Expenses/ExpenseFormPage';
 
 test.describe('Add Bill', () => {
   test.beforeEach(async ({ page }) => {
@@ -15,7 +15,7 @@ test.describe('Add Bill', () => {
     const expenseForm = new ExpenseFormPage(page);
 
     // Navigate to project
-    await projectPage.clickProjectByName('โครงการ A');
+    await projectPage.clickProjectByName('โครงการ C');
     
     // Navigate to expense
     await projectPage.clickExpenseTab();

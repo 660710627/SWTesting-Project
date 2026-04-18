@@ -19,7 +19,13 @@
     "test:dropdown": "playwright test tests_v1/Post/DropdownIncome.test.js",
     "report": "playwright show-report"
   },
-  "keywords": ["playwright", "automation", "testing", "expenses", "income"],
+  "keywords": [
+    "playwright",
+    "automation",
+    "testing",
+    "expenses",
+    "income"
+  ],
   "author": "",
   "license": "ISC",
   "devDependencies": {

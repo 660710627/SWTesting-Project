@@ -23,7 +23,7 @@ export class IncomePage {
   }
 
   async enterAmount(amount: string): Promise<void> {
-    await this.page.getByPlaceholder('0.00').click();
+    await this.page.getByPlaceholder('0.00').click(); 
     await this.page.getByPlaceholder('0.00').fill(amount);
   }
 

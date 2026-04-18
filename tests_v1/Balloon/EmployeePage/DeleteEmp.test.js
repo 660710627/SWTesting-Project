@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
-import { LoginPage } from '../pages/LoginPage';
-import { DeleteEmployeePage } from '../pages/DeleteEmployeePage';
+import { LoginPage } from '../../pages/LoginPage';
+import { DeleteEmployeePage } from '../../pages/Employee/DeleteEmployeePage';
 
 test.describe('Delete Employee', () => {
   test.beforeEach(async ({ page }) => {
@@ -16,6 +16,6 @@ test.describe('Delete Employee', () => {
     await deleteEmployeePage.clickEmployeeMenu();
     
     // Delete employee with first name "test" and last name "test"
-    await deleteEmployeePage.deleteEmployeeByName('test', 'test');
+    await deleteEmployeePage.deleteEmployeeByName('นายก', 'หนู');
   });
 });

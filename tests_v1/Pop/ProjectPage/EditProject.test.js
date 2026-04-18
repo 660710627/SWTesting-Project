@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 import { LoginPage } from '../../pages/LoginPage';
-import { ProjectPage } from '../pages/ProjectPage';
-import { EditProjectPage } from '../pages/EditProjectPage';
+import { ProjectPage } from '../../pages/Project/ProjectPage';
+import { EditProjectPage } from '../../pages/Project/EditProjectPage';
 
 test.describe('Edit Project', () => {
   test.beforeEach(async ({ page }) => {
@@ -15,7 +15,7 @@ test.describe('Edit Project', () => {
     const editProjectPage = new EditProjectPage(page);
 
     // Navigate to project
-    await projectPage.clickProjectByName('โครงการ test');
+    await projectPage.clickProjectByName('โครงการ C');
     
     // Edit project
     await editProjectPage.editProject({

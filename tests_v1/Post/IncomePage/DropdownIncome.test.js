@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { LoginPage } from '../../pages/LoginPage';
-import { IncomePage } from '../pages/IncomePage';
+import { IncomePage } from '../../pages/Income_Expenses/IncomePage';
 
 test.describe('Income Category Dropdown', () => {
   test.beforeEach(async ({ page }) => {

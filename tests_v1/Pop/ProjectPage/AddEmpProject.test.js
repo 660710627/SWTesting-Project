@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 import { LoginPage } from '../../pages/LoginPage';
-import { ProjectPage } from '../pages/ProjectPage';
-import { EmployeePage } from '../pages/EmployeePage';
+import { ProjectPage } from '../../pages/Project/ProjectPage';
+import { EmployeePage } from '../../pages/Employee/EmployeePage';
 
 test.describe('Add Employee', () => {
   test.beforeEach(async ({ page }) => {
@@ -15,14 +15,14 @@ test.describe('Add Employee', () => {
     const employeePage = new EmployeePage(page);
 
     // Navigate to project
-    await projectPage.clickProjectByName('โครงการ A');
+    await projectPage.clickProjectByName('โครงการ C');
     
     // Navigate to employee tab
     await projectPage.clickEmployeeTab();
     
     // Add multiple employees
     await employeePage.addMultipleEmployees([
-      'สมชาย แซ่ตั้ง'
+      'นายก หนู'
     ]);
   });
 });

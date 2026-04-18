@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { LoginPage } from '../../pages/LoginPage';
-import { ProjectFormPage } from '../pages/ProjectFormPage';
+import { ProjectFormPage } from '../../pages/Project/ProjectFormPage';
 
 test.describe('Add Project', () => {
   test.beforeEach(async ({ page }) => {
